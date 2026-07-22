@@ -8,22 +8,6 @@ const fs = require('fs');
 const path = require('path');
 require('dotenv').config();
 
-<<<<<<< HEAD
-const app=express();
-const ROOT = __dirname;
-const DATA = process.env.VERCEL
-  ? path.join('/tmp', 'yss-data')
-  : path.join(ROOT, 'data');
-const USERS=path.join(DATA,'users.json'), APPS=path.join(DATA,'applications.json');
-const PORT=Number(process.env.PORT||3000);
-const JWT_SECRET=process.env.JWT_SECRET;
-if(!JWT_SECRET||JWT_SECRET.length<24){console.warn('UYARI: .env içinde en az 24 karakterli JWT_SECRET tanımlayın. Geliştirme anahtarı kullanılıyor.');}
-const SECRET=JWT_SECRET||'development-only-change-this-secret-now';
-fs.mkdirSync(DATA,{recursive:true});
-for(const f of [USERS,APPS])if(!fs.existsSync(f))fs.writeFileSync(f,'[]');
-const read=f=>{try{return JSON.parse(fs.readFileSync(f,'utf8'))}catch{return []}};
-const write=(f,d)=>fs.writeFileSync(f,JSON.stringify(d,null,2));
-=======
 const app = express();
 const PROJECT_ROOT = __dirname;
 const PUBLIC_ROOT = path.join(PROJECT_ROOT, 'public');
@@ -58,7 +42,6 @@ function readJson(file) {
 function writeJson(file, data) {
   fs.writeFileSync(file, JSON.stringify(data, null, 2), 'utf8');
 }
->>>>>>> 1bfdaa1 (Vercel uyumlu proje yapısı eklendi)
 
 app.disable('x-powered-by');
 app.set('trust proxy', 1);
