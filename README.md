@@ -1,3 +1,4 @@
+Kurumsal medya, idari süreç ve hukuki danışmanlık hizmetlerinin dijital ortamda sunulması amacıyla geliştirilmiş web platformu.
 # YSS Danışmanlık Web Sitesi
 
 YSS Danışmanlık için geliştirilmiş kurumsal web sitesi projesidir.
