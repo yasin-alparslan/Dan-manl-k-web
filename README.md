@@ -1,76 +1,76 @@
-<<<<<<< HEAD
-YSS Danışmanlık Web Sitesi
+# YSS Danışmanlık Web Sitesi
 
-YSS Danışmanlık için hazırlanmış; medya, idari ve hukuki danışmanlık hizmetlerini tanıtan kurumsal web sitesi projesidir.
+YSS Danışmanlık için geliştirilmiş kurumsal web sitesi projesidir.
 
-Özellikler
+## Hizmet Alanları
 
-Medya, idari ve hukuki danışmanlık sayfaları
+- Medya Danışmanlığı
+- İdari Danışmanlık
+- Hukuki Danışmanlık
 
-Güncel yayınlar bölümü
+## Özellikler
 
-İletişim ve başvuru formu
+- Modern ve mobil uyumlu arayüz
+- Kullanıcı kayıt ve giriş sistemi
+- Başvuru takip sistemi
+- Yönetici paneli
+- Güncel yayınlar bölümü
+- KVKK, Çerez Politikası ve Kullanım Koşulları sayfaları
+- SEO uyumlu yapı
+- Vercel uyumlu dağıtım
 
-Kullanıcı kayıt ve giriş sistemi
+## Teknolojiler
 
-Başvuru takip paneli
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- Express.js
 
-Admin yönetim paneli
-
-Mobil uyumlu tasarım
-
-KVKK, çerez ve kullanım koşulları sayfaları
-
-Kullanılan Teknolojiler
-
-HTML
-
-CSS
-
-JavaScript
-
-Node.js
-
-Express
-
-Kurulum
-
-npm install
-npm run dev
-
-Site:
-
-http://localhost:3000
-
-Yapılandırma
-
-.env.example dosyasını .env olarak kopyalayın ve gerekli yönetici bilgilerini doldurun.
-
-Kurumsal ve avukat bilgileri site-config.js dosyasından düzenlenebilir.
-=======
-# YSS Danışmanlık
-
-Medya, idari ve hukuki danışmanlık hizmetleri için hazırlanmış kurumsal web sitesi.
-
-## Yerel kurulum
+## Kurulum
 
 ```bash
 npm install
+npm start
+```
+
+Yerel geliştirme:
+
+```bash
 npm run dev
 ```
 
-Site: `http://localhost:3000`
+## Ortam Değişkenleri
 
-## Vercel ayarları
+`.env` dosyası oluşturun:
 
-Vercel → Project Settings → Environment Variables bölümüne şunları ekleyin:
+```env
+JWT_SECRET=your_secret_key
+ADMIN_EMAIL=admin@example.com
+ADMIN_PASSWORD=strong_password
+NODE_ENV=production
+```
 
-- `JWT_SECRET`: en az 24 karakter
-- `ADMIN_EMAIL`: yönetici e-posta adresi
-- `ADMIN_PASSWORD`: en az 12 karakterli güçlü şifre
-- `NODE_ENV`: `production`
+## Proje Yapısı
 
-Statik dosyalar `public/` klasöründedir. Vercel bu klasörü CDN üzerinden sunar.
+```text
+public/
+├── assets/
+├── index.html
+├── style.css
+├── site.js
+├── yayinlar.html
+├── hizmetler.html
+└── ...
+server.js
+package.json
+vercel.json
+```
 
-> Not: Vercel üzerindeki kullanıcı ve başvuru kayıtları geçici `/tmp` alanında tutulur. Kalıcı canlı kullanım için MongoDB veya PostgreSQL bağlanmalıdır.
->>>>>>> 1bfdaa1 (Vercel uyumlu proje yapısı eklendi)
+## Canlı Yayın
+
+Proje Vercel üzerinde yayınlanmak üzere yapılandırılmıştır.
+
+## Lisans
+
+Bu proje YSS Danışmanlık için geliştirilmiştir.
