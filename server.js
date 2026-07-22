@@ -9,7 +9,10 @@ const path=require('path');
 require('dotenv').config();
 
 const app=express();
-const ROOT=__dirname, DATA=path.join(ROOT,'data');
+const ROOT = __dirname;
+const DATA = process.env.VERCEL
+  ? path.join('/tmp', 'yss-data')
+  : path.join(ROOT, 'data');
 const USERS=path.join(DATA,'users.json'), APPS=path.join(DATA,'applications.json');
 const PORT=Number(process.env.PORT||3000);
 const JWT_SECRET=process.env.JWT_SECRET;
