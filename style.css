@@ -1,0 +1,593 @@
+:root{--navy:#10243e;--navy2:#183654;--gold:#b78b45;--cream:#f7f4ee;--paper:#fff;--ink:#17212b;--muted:#66717d;--line:#dfe5eb;--ok:#1d6b4f;--warn:#9b6b17;--danger:#9c2f2f;--shadow:0 16px 42px rgba(16,36,62,.10)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65}a{color:inherit}.container{width:min(1160px,calc(100% - 32px));margin:auto}.topbar{background:var(--navy);color:#fff;font-size:.9rem}.topbar .container{display:flex;justify-content:space-between;gap:20px;padding:8px 0}.header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;color:var(--navy);letter-spacing:.2px}.brand img{width:44px;height:44px;object-fit:contain}.navlinks{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.navlinks a{text-decoration:none;font-weight:650;font-size:.95rem;color:#304050}.navlinks a:hover,.navlinks a.active{color:var(--gold)}.menu-btn{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 12px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:10px;border:1px solid transparent;text-decoration:none;font-weight:750;cursor:pointer}.btn-primary{background:var(--navy);color:#fff}.btn-primary:hover{background:var(--navy2)}.btn-gold{background:var(--gold);color:#fff}.btn-light{background:#fff;color:var(--navy);border-color:var(--line)}.btn-danger{background:#fff2f2;color:var(--danger);border-color:#efcaca}.hero{background:linear-gradient(135deg,rgba(16,36,62,.97),rgba(24,54,84,.91)),url('logo.png') center/cover;padding:94px 0;color:#fff}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:center}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:800;color:#d6b97b}.hero h1{font-family:Georgia,serif;font-size:clamp(2.4rem,5vw,4.5rem);line-height:1.08;margin:12px 0 20px}.hero p{font-size:1.1rem;color:#e3e9ef;max-width:740px}.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:26px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.section{padding:78px 0}.section.alt{background:var(--cream)}.section-head{max-width:760px;margin-bottom:34px}.section-head h2,.page-hero h1{font-family:Georgia,serif;color:var(--navy);font-size:clamp(2rem,4vw,3.2rem);line-height:1.15;margin:8px 0 14px}.section-head p{color:var(--muted)}.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:var(--shadow)}.card h3{margin:8px 0 10px;color:var(--navy)}.card p{color:var(--muted)}.icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:#eef3f8;color:var(--navy);font-weight:900}.list{padding:0;margin:14px 0;list-style:none}.list li{padding:8px 0 8px 26px;position:relative}.list li:before{content:'✓';position:absolute;left:0;color:var(--ok);font-weight:900}.page-hero{background:var(--cream);border-bottom:1px solid var(--line);padding:64px 0}.breadcrumbs{font-size:.9rem;color:var(--muted)}.notice{border-left:4px solid var(--gold);background:#fffaf0;padding:18px 20px;border-radius:8px}.notice strong{color:var(--navy)}.lawyer-box{background:var(--navy);color:#fff;border-radius:16px;padding:28px}.lawyer-box dl{display:grid;grid-template-columns:180px 1fr;gap:10px 18px}.lawyer-box dt{color:#d6b97b;font-weight:800}.lawyer-box dd{margin:0}.steps{counter-reset:step;display:grid;gap:14px}.step{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start}.step:before{counter-increment:step;content:counter(step);width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-weight:800}.source-card{border:1px solid var(--line);border-radius:14px;padding:20px;background:#fff}.source-card a{color:var(--navy);font-weight:800}.meta{font-size:.88rem;color:var(--muted)}.form{display:grid;gap:16px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field label{display:block;font-weight:750;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;border:1px solid #cfd7df;border-radius:10px;padding:12px 13px;font:inherit}.field textarea{min-height:150px;resize:vertical}.help{font-size:.86rem;color:var(--muted)}.status{padding:12px 14px;border-radius:10px;display:none}.status.show{display:block}.status.ok{background:#eaf7f1;color:var(--ok)}.status.err{background:#fff0f0;color:var(--danger)}.table-wrap{overflow:auto}.table{width:100%;border-collapse:collapse}.table th,.table td{padding:12px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}.badge{display:inline-block;padding:5px 9px;border-radius:999px;background:#edf2f7;font-size:.82rem;font-weight:750}.footer{background:#0b1a2b;color:#d8e0e8;padding:52px 0 22px}.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:26px}.footer a{color:#d8e0e8;text-decoration:none}.footer small{color:#9dadbd}.cookie{position:fixed;left:20px;right:20px;bottom:20px;z-index:50;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);display:none}.cookie.show{display:block}.cookie-row{display:flex;align-items:center;justify-content:space-between;gap:18px}.cookie-actions{display:flex;gap:8px;flex-wrap:wrap}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:100;background:#fff;padding:10px}.auth-shell{min-height:calc(100vh - 160px);display:grid;place-items:center;background:var(--cream);padding:50px 20px}.auth-card{width:min(520px,100%);background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:var(--shadow)}@media(max-width:900px){.hero-grid,.grid-3,.grid-2,.footer-grid{grid-template-columns:1fr}.navlinks{display:none;position:absolute;left:0;right:0;top:76px;background:#fff;border-bottom:1px solid var(--line);padding:18px 24px;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu-btn{display:block}.topbar .container{flex-direction:column;gap:3px}.form-grid{grid-template-columns:1fr}.lawyer-box dl{grid-template-columns:1fr}.hero{padding:70px 0}}
+/* YSS kurumsal logo uyarlaması */
+.brand img{width:52px;height:52px;object-fit:contain;border-radius:8px;background:#000;padding:3px}
+.footer .brand img{width:58px;height:58px}
+.hero{background-image:linear-gradient(135deg,rgba(16,36,62,.97),rgba(24,54,84,.92)),url('/logo.png');background-position:center,85% center;background-size:cover,520px;background-repeat:no-repeat}
+@media(max-width:900px){.brand img{width:46px;height:46px}.hero{background-size:cover,360px;background-position:center,center}}
+
+/* Logonun tamamını kırpmadan alanına sığdır */
+.brand{flex-shrink:0;min-width:max-content}
+.brand img{
+  width:68px;
+  height:68px;
+  object-fit:contain;
+  object-position:center;
+  display:block;
+  background:#000;
+  padding:0;
+  border-radius:10px;
+}
+.nav{min-height:88px}
+.footer .brand img{width:78px;height:78px}
+.hero{
+  background-image:linear-gradient(135deg,rgba(16,36,62,.97),rgba(24,54,84,.92)),url('/logo.png');
+  background-position:center,88% center;
+  background-size:cover,min(46vw,560px) auto;
+  background-repeat:no-repeat;
+}
+@media(max-width:900px){
+  .brand img{width:58px;height:58px}
+  .nav{min-height:76px}
+  .footer .brand img{width:68px;height:68px}
+  .hero{background-position:center,center;background-size:cover,min(86vw,430px) auto}
+}
+
+/* 2026 kurumsal arayüz iyileştirmeleri */
+.brand-copy{display:flex;flex-direction:column;line-height:1.15}.brand-copy strong{font-size:1rem}.brand-copy small{font-size:.68rem;color:var(--muted);font-weight:650;margin-top:4px}.navlinks{flex-wrap:nowrap}.nav-dropdown{position:relative}.nav-dropdown-toggle{border:0;background:transparent;font:inherit;font-weight:650;color:#304050;cursor:pointer;padding:8px 0}.nav-dropdown-toggle:hover,.nav-dropdown.open .nav-dropdown-toggle{color:var(--gold)}.nav-dropdown-menu{display:none;position:absolute;top:calc(100% + 12px);left:-16px;min-width:230px;padding:10px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}.nav-dropdown.open .nav-dropdown-menu{display:grid}.nav-dropdown-menu a{padding:10px 12px;border-radius:8px}.nav-dropdown-menu a:hover{background:var(--cream)}
+.hero{background:linear-gradient(135deg,var(--navy),var(--navy2));padding:82px 0}.hero-grid{grid-template-columns:1.08fr .92fr}.hero h1{font-size:clamp(2.35rem,4.8vw,4.25rem)}.hero-logo-panel{min-height:440px;background:radial-gradient(circle at 50% 42%,rgba(255,255,255,.12),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.2);border-radius:24px;padding:30px;display:grid;place-items:center;box-shadow:0 25px 70px rgba(0,0,0,.24)}.hero-logo-panel img{width:min(100%,390px);height:auto;object-fit:contain;display:block}.hero-service-tags{display:flex;gap:9px;flex-wrap:wrap;justify-content:center}.hero-service-tags span{padding:7px 13px;border:1px solid rgba(214,185,123,.5);border-radius:999px;color:#f5dfb1;font-weight:750;font-size:.86rem}.service-card{display:flex;flex-direction:column}.service-card .btn{margin-top:auto;align-self:flex-start}.svg-icon svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.featured-publication{display:flex;flex-direction:column;border-top:4px solid var(--gold)}.featured-publication a{margin-top:auto}.section-cta{display:flex;justify-content:center;margin-top:28px}.profile-card{text-align:center}.profile-placeholder{width:82px;height:82px;border-radius:50%;display:grid;place-items:center;margin:0 auto 16px;background:var(--navy);color:#fff;font:700 1.6rem Georgia,serif}
+@media(max-width:1080px){.brand-copy small{display:none}.navlinks{gap:12px}.navlinks a,.nav-dropdown-toggle{font-size:.9rem}}
+@media(max-width:900px){.navlinks{top:76px;max-height:calc(100vh - 76px);overflow:auto}.nav-dropdown{width:100%}.nav-dropdown-toggle{width:100%;text-align:left}.nav-dropdown-menu{position:static;box-shadow:none;border:0;border-left:2px solid var(--line);border-radius:0;margin:4px 0 4px 8px;padding:2px 0 2px 10px}.hero-logo-panel{min-height:auto;padding:24px}.hero-logo-panel img{width:min(100%,320px)}.hero-grid{gap:28px}}
+
+/* İlk gösterilen tasarıma dönüş: açık üst menü, lacivert-altın kahraman alanı */
+:root{
+  --navy:#061a31;
+  --navy2:#0b2b4c;
+  --gold:#d8a83f;
+  --gold2:#f1ca68;
+  --cream:#f7f5f0;
+  --line:#e4e0d8;
+  --shadow:0 14px 34px rgba(4,22,42,.11);
+}
+.topbar{background:#041426;color:#f4f6f8;border-bottom:1px solid rgba(216,168,63,.35)}
+.header{background:#fff;box-shadow:0 5px 18px rgba(4,22,42,.07)}
+.nav{min-height:102px}
+.brand img{width:78px;height:78px;background:#000;border-radius:0}
+.brand-copy strong{font-family:Georgia,serif;font-size:1.32rem;text-transform:uppercase;letter-spacing:.04em}
+.brand-copy small{color:#8a671e;font-size:.76rem}
+.navlinks a,.nav-dropdown-toggle{color:#111827;font-weight:700}
+.navlinks>.btn-light{background:linear-gradient(135deg,var(--gold2),var(--gold));border-color:var(--gold);color:#111827;padding:13px 20px}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#111827;box-shadow:0 8px 20px rgba(216,168,63,.25)}
+.btn-outline-gold{background:rgba(3,18,34,.36);color:#fff;border-color:var(--gold)}
+.btn-outline-gold:hover{background:var(--gold);color:#111827}
+.first-showcase{position:relative;overflow:hidden;background:#061a31;padding:0;color:#fff;min-height:510px}
+.first-showcase .hero-bg{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(4,20,38,.98) 0%,rgba(4,20,38,.89) 38%,rgba(4,20,38,.28) 68%,rgba(4,20,38,.66) 100%),url('/assets/hero-consulting.png');background-size:cover;background-position:center right}
+.first-showcase .hero-grid{position:relative;z-index:1;min-height:510px;padding-top:38px;padding-bottom:38px;grid-template-columns:1.1fr .9fr;gap:34px}
+.first-showcase .hero-copy{max-width:650px}
+.first-showcase h1{font-size:clamp(2.7rem,5vw,4.7rem);margin:10px 0 18px}
+.first-showcase h1 span{color:var(--gold2)}
+.first-showcase p{font-size:1.05rem;max-width:610px;color:#f0f4f8}
+.hero-logo-panel{min-height:370px;padding:24px;background:linear-gradient(145deg,rgba(3,18,34,.92),rgba(9,36,62,.88));border:1.5px solid var(--gold);border-radius:22px;box-shadow:0 25px 60px rgba(0,0,0,.34)}
+.hero-logo-panel img{width:min(100%,300px)}
+.hero-panel-title{font:700 clamp(1.4rem,2vw,2rem) Georgia,serif;color:var(--gold2);text-transform:uppercase;letter-spacing:.08em;text-align:center}
+.hero-panel-subtitle{color:var(--gold2);text-align:center;margin-top:-8px}
+.hero-service-tags span{border-color:rgba(241,202,104,.75);color:#fff;background:rgba(255,255,255,.03)}
+.section{padding:66px 0}.section.alt{background:#f6f4ef}
+.card,.source-card{border-color:#ece6d9;box-shadow:0 8px 24px rgba(4,22,42,.08)}
+.service-card{border-top:3px solid var(--gold)}
+.service-card .icon{width:64px;height:64px;border-radius:50%;background:var(--navy);color:var(--gold2)}
+.service-card:nth-child(2) .icon{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#fff}
+.section-head h2,.page-hero h1{color:var(--navy)}
+.footer{background:linear-gradient(180deg,#061a31,#020d19);border-top:2px solid var(--gold)}
+.footer .brand img{width:82px;height:82px;background:#000}
+
+/* Hizmet sayfalarında İngilizce yazı içermeyen ortak Türkçe görsel kullanımı */
+.service-visual-hero{position:relative;overflow:hidden;background:#061a31;color:#fff;min-height:355px;display:flex;align-items:center;border-bottom:2px solid var(--gold)}
+.service-visual-hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(4,20,38,.97),rgba(4,20,38,.82) 43%,rgba(4,20,38,.24)),url('/assets/hero-consulting.png');background-size:cover;background-repeat:no-repeat;z-index:0}
+.service-visual-hero .container{position:relative;z-index:1}
+.service-visual-hero h1{color:#fff;max-width:650px}
+.service-visual-hero p,.service-visual-hero .breadcrumbs{color:#eaf0f5;max-width:650px}
+.service-visual-hero .breadcrumbs a{color:var(--gold2)}
+.service-media .service-visual-hero:before{background-position:42% center}
+.service-admin .service-visual-hero:before{background-position:68% center}
+.service-law .service-visual-hero:before{background-position:90% center}
+
+@media(max-width:900px){
+  .nav{min-height:82px}.brand img{width:60px;height:60px}.brand-copy strong{font-size:1rem}
+  .first-showcase{min-height:auto}.first-showcase .hero-grid{min-height:auto;padding-top:54px;padding-bottom:54px;grid-template-columns:1fr}.first-showcase .hero-bg{background-position:68% center}.hero-logo-panel{min-height:auto}.hero-logo-panel img{width:min(100%,250px)}
+  .service-visual-hero{min-height:300px}.service-visual-hero:before{background-position:70% center!important}
+}
+
+/* =========================================================
+   TÜM SİTE İÇİN BİRLEŞTİRİLMİŞ İLK TASARIM SİSTEMİ
+   ========================================================= */
+body{background:#fff;color:#182230}
+main{min-height:55vh}
+
+/* Bütün iç sayfalarda ana sayfayla aynı kurumsal başlık alanı */
+.page-hero{
+  position:relative;
+  overflow:hidden;
+  isolation:isolate;
+  min-height:315px;
+  display:flex;
+  align-items:center;
+  padding:58px 0;
+  color:#fff;
+  background:#061a31;
+  border-bottom:2px solid var(--gold);
+}
+.page-hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-2;
+  background:
+    linear-gradient(90deg,rgba(3,17,32,.98) 0%,rgba(4,23,43,.92) 42%,rgba(4,23,43,.50) 68%,rgba(4,23,43,.82) 100%),
+    url('/assets/hero-consulting.png') center 48%/cover no-repeat;
+}
+.page-hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:linear-gradient(120deg,transparent 0 64%,rgba(216,168,63,.10) 64% 65%,transparent 65%);
+  pointer-events:none;
+}
+.page-hero .container{position:relative}
+.page-hero h1{color:#fff;max-width:760px;margin-top:10px;font-size:clamp(2.45rem,4.6vw,4rem)}
+.page-hero p{max-width:710px;color:#edf2f7;font-size:1.04rem;margin-bottom:0}
+.page-hero .breadcrumbs,.page-hero .breadcrumbs a{color:#f1ca68}
+.page-hero .breadcrumbs{font-weight:700}
+.page-hero h1::after,.section-head h2::after{
+  content:"";
+  display:block;
+  width:58px;
+  height:3px;
+  margin-top:15px;
+  background:linear-gradient(90deg,var(--gold2),var(--gold));
+  border-radius:10px;
+}
+
+/* Sayfaya göre görselin odak noktası */
+.services-page .page-hero::before{background-position:center 48%}
+.publications-page .page-hero::before{background-position:center 43%}
+.about-page .page-hero::before{background-position:center 55%}
+.contact-page .page-hero::before{background-position:center 50%}
+
+/* Ortak içerik ve kart görünümü */
+.section{padding:64px 0}
+.section.alt{background:linear-gradient(180deg,#faf9f6,#f4f1ea)}
+.card,.source-card,.auth-card,.lawyer-box,.notice{
+  border-radius:14px;
+}
+.card,.source-card{
+  border:1px solid #e7e2d9;
+  box-shadow:0 9px 28px rgba(4,22,42,.08);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.source-card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 16px 36px rgba(4,22,42,.13);
+  border-color:#d9bc7c;
+}
+.btn{border-radius:6px}
+.btn-primary{background:#061a31;color:#fff;border-color:#061a31}
+.btn-primary:hover{background:#0b2b4c}
+.btn-light:hover{border-color:var(--gold);color:#765515}
+.notice{border-left:4px solid var(--gold);background:#fffaf0;border-top:1px solid #eee0bd;border-right:1px solid #eee0bd;border-bottom:1px solid #eee0bd}
+
+/* YAYINLAR: diğer sayfalarla uyumlu tek kart düzeni */
+.publication-toolbar{
+  display:flex;
+  justify-content:space-between;
+  gap:18px;
+  align-items:center;
+  flex-wrap:wrap;
+  margin-bottom:28px;
+}
+.publication-filters{display:flex;gap:9px;flex-wrap:wrap}
+.publication-filter{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  border:1px solid #ded8cc;
+  background:#fff;
+  color:#1b2c3e;
+  border-radius:7px;
+  padding:9px 14px;
+  font-weight:750;
+  cursor:pointer;
+}
+.publication-filter.active,.publication-filter:hover{
+  background:linear-gradient(135deg,var(--gold2),var(--gold));
+  border-color:var(--gold);
+  color:#17212b;
+}
+.publication-sort{
+  border:1px solid #d8dfe6;
+  border-radius:7px;
+  padding:10px 38px 10px 13px;
+  background:#fff;
+  color:#18304a;
+  font-weight:700;
+}
+.publication-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:20px;
+}
+.publication-card{
+  display:grid;
+  grid-template-columns:170px 1fr;
+  min-height:218px;
+  overflow:hidden;
+  padding:0;
+  background:#fff;
+  border:1px solid #e6e0d5;
+  border-radius:13px;
+  box-shadow:0 8px 24px rgba(4,22,42,.08);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.publication-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(4,22,42,.13)}
+.publication-image{position:relative;min-height:100%;overflow:hidden;background:#061a31}
+.publication-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.publication-card:hover .publication-image img{transform:scale(1.035)}
+.publication-body{display:flex;flex-direction:column;padding:20px}
+.publication-category{align-self:flex-start;display:inline-flex;padding:4px 8px;border-radius:4px;background:#061a31;color:#fff;font-size:.72rem;font-weight:850;text-transform:uppercase;letter-spacing:.03em}
+.publication-category.gold{background:#c99125;color:#fff}
+.publication-body h2{font:700 1.12rem/1.28 Georgia,serif;color:#0b2340;margin:11px 0 8px}
+.publication-body p{font-size:.92rem;color:#5f6b77;margin:0 0 13px}
+.publication-meta{display:flex;gap:16px;flex-wrap:wrap;margin-top:auto;color:#65717d;font-size:.8rem}
+.publication-link{font-weight:800;color:#12345a;text-decoration:none;margin-top:10px}
+.publication-link:hover{color:#9a6b17}
+.publication-note{margin-top:28px}
+
+/* Ortak hizmet akışı */
+.process-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.process-item{position:relative;display:grid;grid-template-columns:54px 1fr;gap:13px;padding:18px;background:#fff;border:1px solid #e6e0d5;border-radius:12px}
+.process-number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#061a31;color:#f1ca68;font-weight:850}
+.process-item h3{margin:0 0 5px;color:#102b49}
+.process-item p{margin:0;color:#66717d;font-size:.9rem}
+
+/* Formlar ve giriş/panel sayfaları da aynı kurumsal stile */
+.auth-shell{
+  background:
+    linear-gradient(90deg,rgba(4,20,38,.95),rgba(4,20,38,.72)),
+    url('/assets/hero-consulting.png') center/cover fixed;
+  min-height:calc(100vh - 150px);
+}
+.auth-card{border:1px solid rgba(216,168,63,.55);box-shadow:0 24px 65px rgba(0,0,0,.28)}
+.auth-card h1,.auth-card h2{font-family:Georgia,serif;color:#061a31}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid rgba(216,168,63,.28);border-color:var(--gold)}
+.table th{background:#f7f4ed;color:#102b49}
+.badge{background:#eef2f5;color:#102b49}
+
+/* Footer bütün sayfalarda sabit kurumsal görünüm */
+.footer{background:linear-gradient(180deg,#061a31,#020b15);border-top:2px solid var(--gold);padding-top:42px}
+.footer h3{color:#e9b94f}
+.footer .brand-copy strong{color:#fff}
+.footer .brand-copy small{color:#d8a83f}
+.footer-grid{align-items:start}
+
+@media(max-width:1000px){
+  .publication-grid{grid-template-columns:1fr}
+  .process-row{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:900px){
+  .page-hero{min-height:275px;padding:46px 0}.page-hero::before{background-position:66% center!important}
+  .page-hero h1{font-size:clamp(2.1rem,10vw,3.2rem)}
+  .publication-card{grid-template-columns:138px 1fr}
+}
+@media(max-width:620px){
+  .publication-card{grid-template-columns:1fr}
+  .publication-image{height:190px}
+  .publication-toolbar{align-items:stretch}.publication-sort{width:100%}
+  .process-row{grid-template-columns:1fr}
+}
+
+/* ===== Gösterilen örneğe sadık final tasarım ===== */
+:root{--mock-navy:#03182f;--mock-navy2:#082846;--mock-gold:#d7a33a;--mock-gold2:#f1c15b;--mock-cream:#fbfaf7}
+.mockup-theme{background:var(--mock-cream)}
+.mockup-topbar{background:#021326;border-bottom:1px solid rgba(215,163,58,.35);font-size:.82rem}
+.mockup-topbar .container{min-height:35px;display:flex;align-items:center;justify-content:space-between;gap:20px}.trust-strip,.contact-strip{display:flex;gap:28px;align-items:center}.trust-strip span:first-letter,.contact-strip span:first-letter{color:var(--mock-gold2)}
+.mockup-header{background:#fff;box-shadow:0 2px 12px rgba(2,19,38,.12);position:sticky;top:0;z-index:50}.mockup-header .nav{min-height:102px}.mockup-header .brand img{width:78px;height:78px;object-fit:contain;background:#000;border-radius:50%}.mockup-header .brand-copy strong{font:700 1.45rem Georgia,serif;text-transform:uppercase;color:#071a31;letter-spacing:.04em}.mockup-header .brand-copy small{color:#a27219}.mockup-header .navlinks>a,.mockup-header .nav-dropdown-toggle{font-weight:750;color:#111b29}.mockup-header .navlinks>a.active{color:#a87516;border-bottom:2px solid var(--mock-gold)}.tracking-btn{padding:12px 22px;border-radius:6px}
+.mockup-hero{position:relative;overflow:hidden;background:#041a32;color:#fff;min-height:365px}.mockup-hero-bg{position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,18,35,.98),rgba(3,25,48,.83) 45%,rgba(3,25,48,.35)),url('/assets/hero-consulting.png') center/cover no-repeat}.mockup-hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-top:34px;padding-bottom:34px}.mockup-hero-copy{max-width:650px}.mockup-hero-copy h1{font:700 clamp(2.8rem,5.3vw,4.8rem)/1.06 Georgia,serif;margin:8px 0 20px}.mockup-hero-copy h1 span{color:var(--mock-gold2)}.mockup-hero-copy p{font-size:1.08rem;max-width:610px;color:#f1f4f7}.mockup-logo-card{justify-self:end;width:min(100%,480px);min-height:315px;border:1.5px solid var(--mock-gold);border-radius:22px;background:linear-gradient(145deg,rgba(4,24,45,.96),rgba(1,13,26,.94));display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;box-shadow:0 25px 60px rgba(0,0,0,.28)}.mockup-logo-card img{width:230px;height:230px;object-fit:contain}.mockup-logo-card h2{font:700 1.65rem Georgia,serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mock-gold2);margin:-4px 0 0}.mockup-logo-card>p{color:var(--mock-gold2);margin:0}.logo-services{display:flex;gap:30px;margin-top:12px}.logo-services span{color:#fff;font-weight:700}
+.service-ribbon{background:#fff;padding:10px 0 18px;box-shadow:0 8px 24px rgba(2,19,38,.07)}.mock-service-card{display:grid;grid-template-columns:78px 1fr;gap:18px;align-items:center;background:#fff;border:1px solid #e8e0d3;border-radius:10px;padding:18px 20px;box-shadow:0 6px 18px rgba(2,19,38,.08)}.mock-icon{width:70px;height:70px;border-radius:50%;display:grid;place-items:center;background:var(--mock-navy);color:var(--mock-gold2);font-size:2rem}.mock-icon.gold{background:linear-gradient(135deg,var(--mock-gold2),#b57914);color:#fff}.mock-service-card h3{font:700 1.28rem Georgia,serif;color:#111c2a;margin:0 0 5px}.mock-service-card p{font-size:.88rem;line-height:1.48;margin:0 0 7px;color:#4e5a67}.mock-service-card a{font-weight:800;color:#0a2a50;text-decoration:none}
+.mock-publications{background:#fbfaf7;padding:18px 0 26px}.mock-section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.mock-section-title h2{font:700 1.7rem Georgia,serif;color:#15202c;margin:0}.mock-section-title h2:after{content:"";display:block;width:42px;height:2px;background:var(--mock-gold);margin-top:5px}.mock-section-title>a{border:1px solid #183653;padding:8px 14px;border-radius:5px;text-decoration:none;font-weight:750;color:#0b2b4d}.mock-pub-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.mock-pub-card{display:grid;grid-template-columns:42% 58%;background:#fff;border:1px solid #e2ded6;border-radius:9px;overflow:hidden;min-height:210px;box-shadow:0 5px 15px rgba(2,19,38,.07)}.mock-pub-card img{width:100%;height:100%;object-fit:cover}.mock-pub-card>div{padding:15px}.mock-pub-card span{display:inline-block;background:#082542;color:#fff;font-size:.67rem;font-weight:800;padding:4px 7px;border-radius:4px;text-transform:uppercase}.mock-pub-card:nth-child(2) span{background:#c58b20}.mock-pub-card h3{font:700 1rem/1.3 Georgia,serif;color:#0a2645;margin:9px 0}.mock-pub-card p{font-size:.82rem;line-height:1.5;color:#56616d}.mock-pub-card small{font-weight:700;color:#334354}
+.trust-band{background:linear-gradient(180deg,#06203b,#031426);color:#fff;border-top:1px solid rgba(215,163,58,.35);border-bottom:1px solid rgba(215,163,58,.35)}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr)}.trust-grid>div{padding:20px 24px;border-right:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column}.trust-grid>div:last-child{border-right:0}.trust-grid b{color:#fff}.trust-grid b:first-letter{color:var(--mock-gold2)}.trust-grid span{font-size:.83rem;color:#e1e8ee}
+.mockup-footer{padding-top:28px}.mockup-footer .footer-grid{grid-template-columns:1.3fr repeat(4,1fr);gap:28px}.footer-brand img{width:70px;height:70px}.footer-bottom{border-top:1px solid #2a3b4f;margin-top:22px;padding:15px 0;text-align:center;color:#c9d1d8;font-size:.84rem}
+/* İç sayfaları da aynı örneğe yaklaştır */
+body:not(.home-page) .topbar .container{min-height:35px}body:not(.home-page) .header{background:#fff}body:not(.home-page) .nav{min-height:96px}body:not(.home-page) .page-hero,body:not(.home-page) .service-visual-hero{min-height:270px;padding:44px 0;background:#041a32}body:not(.home-page) .page-hero::before,body:not(.home-page) .service-visual-hero:before{background-image:linear-gradient(90deg,rgba(2,18,35,.97),rgba(3,25,48,.78) 50%,rgba(3,25,48,.25)),url('/assets/hero-consulting.png')!important;background-position:center!important}body:not(.home-page) .page-hero h1,body:not(.home-page) .service-visual-hero h1{font-size:clamp(2.5rem,5vw,4rem);color:#fff}.section-head h2{font:700 clamp(1.8rem,3vw,2.5rem) Georgia,serif}.grid-3>.card{border-top:0}.card .icon{background:var(--mock-navy);color:var(--mock-gold2)}
+@media(max-width:1000px){.mockup-hero-grid{grid-template-columns:1fr}.mockup-logo-card{justify-self:start;width:100%}.mock-pub-grid{grid-template-columns:1fr}.trust-grid{grid-template-columns:repeat(2,1fr)}.mockup-footer .footer-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){.mockup-topbar{display:none}.mockup-header .nav{min-height:78px}.mockup-header .brand img{width:58px;height:58px}.mockup-hero-grid{padding-top:44px;padding-bottom:44px}.service-ribbon .grid-3{grid-template-columns:1fr}.mock-pub-card{grid-template-columns:160px 1fr}}
+@media(max-width:620px){.mockup-logo-card img{width:190px;height:190px}.mockup-logo-card h2{font-size:1.2rem}.logo-services{gap:12px;font-size:.82rem}.mock-pub-card{grid-template-columns:1fr}.mock-pub-card img{height:180px}.trust-grid,.mockup-footer .footer-grid{grid-template-columns:1fr}.trust-grid>div{border-right:0;border-bottom:1px solid rgba(255,255,255,.1)}}
+
+
+/* === Görsel dağılım güncellemesi: her ana bölüm için farklı görsel === */
+.page-hero::before{
+  background:
+    linear-gradient(90deg,rgba(3,17,32,.98) 0%,rgba(4,23,43,.92) 42%,rgba(4,23,43,.50) 68%,rgba(4,23,43,.82) 100%);
+}
+.services-page .page-hero::before{
+  background:
+    linear-gradient(90deg,rgba(3,17,32,.98) 0%,rgba(4,23,43,.92) 42%,rgba(4,23,43,.50) 68%,rgba(4,23,43,.82) 100%),
+    url('/assets/hizmetler-hero.png') center 52%/cover no-repeat;
+}
+.publications-page .page-hero::before{
+  background:
+    linear-gradient(90deg,rgba(3,17,32,.98) 0%,rgba(4,23,43,.90) 42%,rgba(4,23,43,.52) 68%,rgba(4,23,43,.82) 100%),
+    url('/assets/yayinlar-hero.png') center 52%/cover no-repeat;
+}
+.about-page .page-hero::before{
+  background:
+    linear-gradient(90deg,rgba(3,17,32,.98) 0%,rgba(4,23,43,.90) 42%,rgba(4,23,43,.48) 68%,rgba(4,23,43,.82) 100%),
+    url('/assets/hakkimizda-hero.png') center 48%/cover no-repeat;
+}
+.contact-page .page-hero::before{
+  background:
+    linear-gradient(90deg,rgba(3,17,32,.98) 0%,rgba(4,23,43,.90) 42%,rgba(4,23,43,.48) 68%,rgba(4,23,43,.82) 100%),
+    url('/assets/iletisim-hero.png') center 48%/cover no-repeat;
+}
+.user-panel-page .page-hero::before{
+  background:
+    linear-gradient(90deg,rgba(3,17,32,.98) 0%,rgba(4,23,43,.90) 42%,rgba(4,23,43,.50) 68%,rgba(4,23,43,.82) 100%),
+    url('/assets/panel-hero.png') center 50%/cover no-repeat;
+}
+.admin-panel-page .page-hero::before{
+  background:
+    linear-gradient(90deg,rgba(3,17,32,.98) 0%,rgba(4,23,43,.90) 42%,rgba(4,23,43,.48) 68%,rgba(4,23,43,.82) 100%),
+    url('/assets/admin-panel-hero.png') center 50%/cover no-repeat;
+}
+.service-visual-hero:before{
+  background:
+    linear-gradient(90deg,rgba(4,20,38,.97),rgba(4,20,38,.82) 43%,rgba(4,20,38,.24));
+}
+.service-media .service-visual-hero:before{
+  background:
+    linear-gradient(90deg,rgba(4,20,38,.97),rgba(4,20,38,.82) 43%,rgba(4,20,38,.24)),
+    url('/assets/medya-hero.png') center/cover no-repeat;
+}
+.service-admin .service-visual-hero:before{
+  background:
+    linear-gradient(90deg,rgba(4,20,38,.97),rgba(4,20,38,.82) 43%,rgba(4,20,38,.24)),
+    url('/assets/idari-hero.png') center/cover no-repeat;
+}
+.service-law .service-visual-hero:before{
+  background:
+    linear-gradient(90deg,rgba(4,20,38,.97),rgba(4,20,38,.82) 43%,rgba(4,20,38,.24)),
+    url('/assets/hukuki-hero.png') center/cover no-repeat;
+}
+.auth-shell{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(180deg,#f6f3ec,#f0ede5)}
+.auth-shell::before{
+  content:"";
+  position:absolute;inset:0;z-index:-2;
+  background:linear-gradient(90deg,rgba(3,17,32,.94),rgba(4,23,43,.72) 40%,rgba(4,23,43,.18)),
+             radial-gradient(circle at right top,rgba(216,168,63,.16),transparent 38%);
+}
+.auth-shell::after{
+  content:"";
+  position:absolute;inset:0;z-index:-1;opacity:.95;
+  background-position:center;background-size:cover;background-repeat:no-repeat;
+}
+.login-page .auth-shell::after{background-image:url('/assets/login-hero.png')}
+.register-page .auth-shell::after{background-image:url('/assets/register-hero.png')}
+.admin-login-page .auth-shell::after{background-image:url('/assets/admin-login-hero.png')}
+.auth-card{background:rgba(255,255,255,.96);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.8)}
+.mock-pub-card img{width:100%;height:180px;object-fit:cover;display:block}
+.mock-pub-card{overflow:hidden}
+@media(max-width:900px){
+  .page-hero,.service-visual-hero{min-height:260px}
+  .auth-shell::after{background-position:center right}
+}
+
+/* =========================================================
+   PREMIUM KURUMSAL İNCE AYARLAR
+   ========================================================= */
+:root{
+  --premium-navy:#031426;
+  --premium-navy-soft:#082844;
+  --premium-gold:#c9942f;
+  --premium-gold-light:#efc866;
+  --premium-paper:#fffdf9;
+  --premium-ivory:#f5f1e8;
+  --premium-text:#132235;
+  --premium-muted:#667385;
+  --premium-line:rgba(8,40,68,.12);
+  --premium-shadow:0 20px 60px rgba(3,20,38,.11);
+}
+body{
+  color:var(--premium-text);
+  background:linear-gradient(180deg,#fff 0%,#fffdf9 58%,#faf7f0 100%);
+  letter-spacing:.005em;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+.container{width:min(1220px,calc(100% - 44px))}
+
+/* Üst alan ve navigasyon */
+.mockup-topbar{
+  background:linear-gradient(90deg,#020d1a,#061a31 55%,#020d1a);
+  border-bottom:1px solid rgba(239,200,102,.42);
+  box-shadow:inset 0 -1px rgba(255,255,255,.03);
+}
+.mockup-topbar .container{min-height:38px;align-items:center}
+.trust-strip span,.contact-strip span{opacity:.94}
+.mockup-header{
+  border-bottom:1px solid rgba(5,26,49,.08);
+  box-shadow:0 9px 28px rgba(3,20,38,.075);
+}
+.mockup-header .nav{min-height:106px}
+.mockup-header .brand{gap:15px}
+.mockup-header .brand img{
+  filter:drop-shadow(0 6px 14px rgba(3,20,38,.18));
+  transition:transform .28s ease,filter .28s ease;
+}
+.mockup-header .brand:hover img{transform:translateY(-2px);filter:drop-shadow(0 10px 20px rgba(201,148,47,.22))}
+.brand-copy strong{font-size:1.36rem;color:#061a31}
+.brand-copy small{font-size:.74rem;letter-spacing:.075em;text-transform:uppercase;color:#9a6c18}
+.navlinks{gap:24px}
+.navlinks>a,.nav-dropdown-toggle{position:relative;padding:13px 2px;font-weight:750}
+.navlinks>a:not(.btn)::after,.nav-dropdown-toggle::after{
+  content:"";position:absolute;left:50%;right:50%;bottom:3px;height:2px;
+  background:linear-gradient(90deg,var(--premium-gold-light),var(--premium-gold));
+  transition:left .22s ease,right .22s ease;
+}
+.navlinks>a:not(.btn):hover::after,.navlinks>a.active::after,.nav-dropdown.open .nav-dropdown-toggle::after{left:0;right:0}
+.nav-dropdown-menu{
+  border:1px solid rgba(201,148,47,.28);
+  box-shadow:0 22px 50px rgba(3,20,38,.18);
+  padding:12px;border-radius:14px;
+}
+.nav-dropdown-menu a{padding:11px 13px}
+.tracking-btn,.navlinks>.btn-light{
+  background:linear-gradient(135deg,#f3d27c,#c9942f);
+  border:1px solid #c08a24;color:#102033;
+  box-shadow:0 9px 24px rgba(201,148,47,.23);
+}
+.tracking-btn:hover,.navlinks>.btn-light:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(201,148,47,.3)}
+
+/* Kahraman ve sayfa başlıkları */
+.mockup-hero,.page-hero,.service-visual-hero{border-bottom:1px solid rgba(239,200,102,.65)}
+.mockup-hero-bg::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 76% 48%,rgba(239,200,102,.14),transparent 27%);
+  pointer-events:none;
+}
+.mockup-hero-grid{min-height:430px;padding-top:46px;padding-bottom:46px}
+.mockup-hero-copy .eyebrow,.page-hero .breadcrumbs,.service-visual-hero .breadcrumbs{
+  letter-spacing:.16em;text-transform:uppercase;font-size:.76rem;font-weight:850;
+}
+.mockup-hero-copy h1,.page-hero h1,.service-visual-hero h1{
+  text-wrap:balance;text-shadow:0 9px 25px rgba(0,0,0,.22);
+}
+.mockup-hero-copy p,.page-hero p,.service-visual-hero p{max-width:680px;line-height:1.82}
+.mockup-logo-card{
+  border-color:rgba(239,200,102,.9);
+  background:linear-gradient(145deg,rgba(8,40,68,.94),rgba(1,12,24,.98));
+  box-shadow:0 30px 75px rgba(0,0,0,.36),inset 0 1px rgba(255,255,255,.07);
+}
+.mockup-logo-card::before{
+  content:"";position:absolute;inset:11px;border:1px solid rgba(239,200,102,.13);border-radius:15px;pointer-events:none;
+}
+.mockup-logo-card{position:relative}
+.mockup-logo-card img{filter:drop-shadow(0 16px 26px rgba(0,0,0,.35))}
+.logo-services span{padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.045);border:1px solid rgba(239,200,102,.2)}
+
+/* Butonlar */
+.btn{min-height:46px;border-radius:8px;transition:transform .2s ease,box-shadow .2s ease,background .2s ease,border-color .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{
+  background:linear-gradient(135deg,#f3d27c 0%,#d8a83f 52%,#ba7d1e 100%);
+  border-color:#c28b26;color:#142033;box-shadow:0 10px 28px rgba(201,148,47,.28)
+}
+.btn-gold:hover{box-shadow:0 16px 34px rgba(201,148,47,.35)}
+.btn-primary{background:linear-gradient(135deg,#061a31,#0b3154);box-shadow:0 10px 24px rgba(3,20,38,.16)}
+.btn-outline-gold{border-width:1.5px}
+
+/* Bölüm ve kart yüzeyleri */
+.section{padding:76px 0}
+.section.alt{background:linear-gradient(180deg,#f8f5ee,#f2ede2)}
+.section-head{margin-bottom:39px}
+.section-head h2{letter-spacing:-.02em}
+.card,.source-card,.publication-card,.mock-service-card,.mock-pub-card,.auth-card,.lawyer-box{
+  box-shadow:var(--premium-shadow);
+}
+.card,.source-card,.mock-service-card,.mock-pub-card,.publication-card{
+  border-color:rgba(8,40,68,.1);
+  background:linear-gradient(180deg,#fff,#fffdfa);
+}
+.card:hover,.source-card:hover,.mock-service-card:hover,.mock-pub-card:hover,.publication-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 28px 65px rgba(3,20,38,.15);
+  border-color:rgba(201,148,47,.42);
+}
+.service-ribbon{position:relative;z-index:2;margin-top:-1px;background:linear-gradient(180deg,#fff,#fbf8f2)}
+.mock-service-card{min-height:176px;padding:25px 26px;border-radius:15px}
+.mock-service-card h3{font-size:1.3rem;margin-bottom:7px}
+.mock-service-card p{line-height:1.68}
+.mock-icon{box-shadow:inset 0 0 0 1px rgba(239,200,102,.24),0 12px 28px rgba(3,20,38,.14)}
+.mock-publications{padding-top:68px;padding-bottom:78px}
+.mock-section-title{margin-bottom:23px}
+.mock-section-title h2{font-size:2.15rem;letter-spacing:-.025em}
+.mock-pub-grid{gap:24px}
+.mock-pub-card{border-radius:15px}
+.mock-pub-card img{height:205px}
+.mock-pub-card>div{padding:22px}
+.mock-pub-card span,.publication-category{letter-spacing:.04em}
+.mock-pub-card h3{font-size:1.1rem;line-height:1.43}
+
+/* Yayınlar */
+.publication-toolbar{padding:13px;border-radius:13px;background:#fff;border:1px solid var(--premium-line);box-shadow:0 10px 28px rgba(3,20,38,.06)}
+.publication-filter{border-radius:8px}
+.publication-card{min-height:236px;border-radius:15px}
+.publication-image::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(3,20,38,.16));pointer-events:none}
+.publication-body{padding:23px}
+.publication-body h2{font-size:1.18rem}
+.publication-link{display:inline-flex;margin-top:13px;color:#8d6118;font-weight:800;text-decoration:none}
+.publication-link:hover{color:#061a31}
+
+/* Formlar ve paneller */
+.field input,.field select,.field textarea{
+  border:1px solid rgba(8,40,68,.18);background:#fffefb;border-radius:9px;
+  box-shadow:inset 0 1px 2px rgba(3,20,38,.025);
+  transition:border-color .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:none;border-color:#c9942f;background:#fff;
+  box-shadow:0 0 0 4px rgba(201,148,47,.13)
+}
+.auth-shell{min-height:calc(100vh - 145px);padding:76px 20px}
+.auth-card{border-radius:18px;padding:36px;max-width:540px}
+.auth-card h1{font:700 clamp(2rem,4vw,2.8rem)/1.12 Georgia,serif;color:#061a31;margin-top:0}
+.table-wrap{border-radius:14px;border:1px solid rgba(8,40,68,.1);box-shadow:0 18px 45px rgba(3,20,38,.08);background:#fff;overflow:auto}
+.table th{background:#061a31;color:#fff;font-size:.84rem;letter-spacing:.035em}
+.table td{background:#fff}
+.table tbody tr:hover td{background:#fbf7ee}
+
+/* Güven şeridi ve footer */
+.trust-band{background:linear-gradient(90deg,#020d19,#061a31 52%,#020d19);border-top:1px solid rgba(239,200,102,.25);border-bottom:1px solid rgba(239,200,102,.24)}
+.trust-grid>div{padding-top:24px;padding-bottom:24px}
+.trust-grid b{color:#efc866;font-size:1.02rem}
+.mockup-footer,.footer{
+  background:radial-gradient(circle at 12% 0%,rgba(13,55,92,.78),transparent 34%),linear-gradient(180deg,#031427,#010a13);
+  border-top:1px solid rgba(239,200,102,.56)
+}
+.mockup-footer .footer-grid,.footer .footer-grid{padding-top:8px}
+.footer h3,.mockup-footer h3{color:#efc866;font-size:1rem;letter-spacing:.035em}
+.footer a,.mockup-footer a{transition:color .18s ease}
+.footer a:hover,.mockup-footer a:hover{color:#efc866}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:29px;padding-top:19px;color:#aeb9c5}
+
+/* İnce animasyonlar */
+@media(prefers-reduced-motion:no-preference){
+  main>section{animation:premiumFade .55s ease both}
+  main>section:nth-child(2){animation-delay:.05s}
+  main>section:nth-child(3){animation-delay:.1s}
+  @keyframes premiumFade{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+}
+
+@media(max-width:900px){
+  .container{width:min(100% - 28px,1220px)}
+  .mockup-header .nav{min-height:80px}
+  .mockup-header .brand img{width:60px;height:60px}
+  .navlinks{gap:8px;padding:20px 24px 26px}
+  .navlinks>a,.nav-dropdown-toggle{width:100%;padding:11px 0}
+  .mockup-hero-grid{min-height:auto;padding-top:52px;padding-bottom:52px}
+  .mockup-logo-card{width:100%;min-height:300px}
+  .section{padding:60px 0}
+  .publication-toolbar{padding:10px}
+}
+@media(max-width:620px){
+  .container{width:min(100% - 22px,1220px)}
+  .mockup-hero-copy h1{font-size:2.55rem}
+  .mockup-pub-card img{height:210px}
+  .auth-card{padding:27px 22px}
+  .btn{width:100%}
+  .hero-actions .btn{width:auto;flex:1 1 180px}
+}
+
+/* Ana sayfa güncel yayın yönlendirmeleri */
+.mock-pub-link{display:block;color:inherit;text-decoration:none;border-radius:inherit}
+.mock-pub-link .mock-pub-card{height:100%;cursor:pointer}
+.mock-pub-link:focus-visible{outline:3px solid var(--gold);outline-offset:5px;border-radius:14px}
+.mock-pub-link:hover small{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
